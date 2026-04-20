@@ -1,0 +1,82 @@
+.create-session {
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    align-self: flex-start;
+    width: 40%;
+    margin: 2rem;
+}
+.homepage-row {
+    display: flex;
+    gap: 1rem;
+    flex: 1;
+    padding: 2rem;
+    flex-direction: row;
+    width: auto;
+    align-self: center;
+}
+.homepage-column {
+    display: flex;
+    gap: 1rem;
+    flex: 1;
+    padding: 2rem;
+    flex-direction: column;
+    width: auto;
+    align-self: center;
+}
+
+.public-collage-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 0.75rem;
+}
+
+.public-collage-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: left;
+    gap: 1rem;
+}
+
+.public-collage-title {
+    margin: 0;
+    font-weight: 600;
+}
+
+@media (max-width: 1024px) {
+    .create-session {
+        width: 100%;
+        margin: 0;
+    }
+
+    .homepage-row {
+        width: 100%;
+        padding: 1rem 0;
+        flex-direction: column;
+    }
+
+    .homepage-column {
+        width: 100%;
+        padding: 0.5rem 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .homepage-row {
+        gap: 0.75rem;
+    }
+
+    .public-collage-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .public-collage-item button {
+        width: 100%;
+    }
+}
